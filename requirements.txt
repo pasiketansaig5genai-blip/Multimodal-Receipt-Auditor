@@ -1,0 +1,5 @@
+groq>=0.18.0
+streamlit>=1.35.0
+pydantic>=2.7.0
+pillow>=10.3.0
+python-dotenv>=1.0.1
